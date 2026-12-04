@@ -11,3 +11,5 @@ I am learning python.
 ``````/`0```0`\
 ``````|`\___/`|
 ``````\_______/
+
+![cool gif](gif/cool.gif)
